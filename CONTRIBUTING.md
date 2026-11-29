@@ -12,13 +12,9 @@ Merci de l'intérêt que vous portez au projet !
 ## Ce qui n'est pas accepté
 
 **Les contributions de code ou de texte extérieures (pull requests, correctifs, traductions, modèles) ne sont pas
-acceptées.** Les propositions de ce type seront fermées sans être lues, pour ne pas reprendre involontairement une
-idée de leur contenu.
+acceptées pour l'instant.**
 
-Ce choix permet à l'auteur de rester seul titulaire des droits sur le code, et donc de garder la liberté de proposer
-plus tard des services, des formations ou des extensions autour du projet.
-
-Il ne limite en rien vos droits : Modulettre est sous licence **GNU AGPL-3.0**. Vous pouvez l'utiliser, l'étudier, le
+Modulettre est sous licence **GNU AGPL-3.0**. Vous pouvez l'utiliser, l'étudier, le
 modifier et redistribuer vos modifications selon les termes de cette licence (voir le fichier `LICENSE`), dans votre
 propre copie du projet.
 
