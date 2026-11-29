@@ -1,0 +1,41 @@
+Modulettre
+Copyright (C) 2026 Cyril ROGER
+
+Ce programme est un logiciel libre : vous pouvez le redistribuer et/ou le modifier selon les termes de la
+GNU Affero General Public License telle que publiée par la Free Software Foundation, version 3 (fichier LICENSE).
+Il est distribué dans l'espoir qu'il sera utile, mais SANS AUCUNE GARANTIE, sans même la garantie implicite de
+QUALITÉ MARCHANDE ou d'ADÉQUATION À UN USAGE PARTICULIER.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero
+General Public License as published by the Free Software Foundation, version 3 (see LICENSE). It is distributed
+in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+
+CONDITION SUPPLÉMENTAIRE (article 7, paragraphe b, de la GNU AGPL-3.0)
+---------------------------------------------------------------------
+
+Toute version de ce programme, modifiée ou non, doit conserver la mention d'auteur suivante dans les mentions
+légales qu'elle affiche à ses utilisateurs (page « Licence et code source » de l'interface, ou son équivalent) :
+
+    « Modulettre, créé par Cyril ROGER »
+
+ADDITIONAL TERM (section 7, paragraph b, of the GNU AGPL-3.0)
+
+Any version of this program, modified or not, must preserve the following author attribution in the
+Appropriate Legal Notices it displays to its users (the "Licence et code source" page of the interface, or
+its equivalent):
+
+    "Modulettre, created by Cyril ROGER"
+
+
+COMPOSANTS TIERS / THIRD-PARTY COMPONENTS
+-----------------------------------------
+
+Modulettre utilise des composants libres, chacun sous sa propre licence :
+Flask, Werkzeug, Jinja2, Click, ItsDangerous, MarkupSafe, Blinker (BSD-3 / MIT), python-docx, lxml (MIT / BSD-3),
+openpyxl, et_xmlfile (MIT), num2words (LGPL-2.1), docopt (MIT), pypdf (BSD-3), requests (Apache-2.0),
+urllib3, charset-normalizer (MIT), idna (BSD-3), certifi (MPL-2.0), Waitress (ZPL-2.1), pywebview (BSD-3), pythonnet (MIT), Quill (BSD-3),
+Alpine.js et SortableJS (MIT ; textes dans app/static/vendor/), police Lexend (SIL Open Font License 1.1, fichier
+non modifié, texte dans app/static/vendor/lexend/OFL.txt).
+L'édition full contient LibreOffice (MPL-2.0), non modifié : https://www.libreoffice.org/download/source-code/
